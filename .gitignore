@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 构建产物
+out/
+dist*/
+build/
+
+# TypeScript 增量缓存
+*.tsbuildinfo
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地测试数据与临时文件
+test-fixtures/
+.sumtest/
